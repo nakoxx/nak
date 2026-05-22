@@ -1,0 +1,16 @@
+{
+  "name": "nak",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:admin\" \"npm run dev:shop\"",
+    "dev:admin": "npm --prefix frontend-admin run dev",
+    "dev:shop": "npm --prefix frontend-shop run dev",
+    "dev:api": "conda run -n nak uvicorn main:app --reload --app-dir backend",
+    "dev:app": "npm --prefix frontend-app run start",
+    "install:all": "npm --prefix frontend-admin install && npm --prefix frontend-shop install && npm --prefix frontend-app install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
