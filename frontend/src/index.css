@@ -1,0 +1,137 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css");
+@import "tailwindcss";
+
+@theme {
+  /* Font family */
+  --font-sans: 'Pretendard', sans-serif;
+
+  /* Typography */
+  --text-heading1: 2.25rem;
+  --text-heading1--line-height: 2.75rem;
+  --text-heading1--font-weight: 700;
+
+  --text-heading2: 1.75rem;
+  --text-heading2--line-height: 2.25rem;
+  --text-heading2--font-weight: 700;
+
+  --text-heading3: 1.25rem;
+  --text-heading3--line-height: 1.75rem;
+  --text-heading3--font-weight: 700;
+
+  --text-subtitle1: 1rem;
+  --text-subtitle1--line-height: 1.5rem;
+  --text-subtitle1--font-weight: 700;
+
+  --text-subtitle2: 1rem;
+  --text-subtitle2--line-height: 1.5rem;
+  --text-subtitle2--font-weight: 400;
+
+  --text-subtitle3: 0.875rem;
+  --text-subtitle3--line-height: 1.25rem;
+  --text-subtitle3--font-weight: 700;
+
+  --text-subtitle4: 0.875rem;
+  --text-subtitle4--line-height: 1.25rem;
+  --text-subtitle4--font-weight: 400;
+
+  --text-body1: 0.8125rem;
+  --text-body1--line-height: 1.125rem;
+  --text-body1--font-weight: 700;
+
+  --text-body2: 0.8125rem;
+  --text-body2--line-height: 1.125rem;
+  --text-body2--font-weight: 400;
+
+  --text-body3: 0.75rem;
+  --text-body3--line-height: 1rem;
+  --text-body3--font-weight: 700;
+
+  --text-body4: 0.75rem;
+  --text-body4--line-height: 1rem;
+  --text-body4--font-weight: 400;
+
+  --text-button-line: 0.75rem;
+  --text-button-line--line-height: 1rem;
+  --text-button-line--font-weight: 400;
+
+  /* Colors - primary */
+  --color-primary-100: #13554F;
+  --color-primary-90: #0D7066;
+  --color-primary-80: #37857E;
+  --color-primary-60: #009688;
+  --color-primary-50: #49A79E;
+  --color-primary-40: #4DB6AC;
+  --color-primary-30: #B3E0DB;
+  --color-primary-20: #E6F5F3;
+
+
+  /* Colors - text */
+  --color-text-100: #303133;
+  --color-text-90: #606266;
+  --color-text-80: #909399;
+  --color-text-70: #A8ABB2;
+  --color-text-60: #C0C4CC;
+  --color-text-50: #FAFAF8;
+}
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: 'Pretendard', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Pretendard', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+}
+
+#root {
+  min-height: 100svh;
+}
+
